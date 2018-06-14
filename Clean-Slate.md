@@ -69,6 +69,9 @@ Excluding "assets" and any "_*" dirs, work through all of the other directories 
   - `git push origin master`
 
 ## 9. Migrate last year's GitHub wiki from one repository to another
+
+First, create the wiki in the new repository by visiting it and creating an index page. Then, download the git repos behind both wikis and copy of the files of last year into this year. Here's the process on the command line:
+
 ```sh
 # clone the 2 wikis
 git clone https://github.com/code4lib/2017.code4lib.org.wiki.git
