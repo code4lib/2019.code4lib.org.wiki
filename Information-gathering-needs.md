@@ -1,6 +1,6 @@
 ###  Contact information (and who supplies the info)
 - Main Conference Committee (LPC)
-- Sponsorhips 
+- Sponsorships 
 - Scholarships
 - Code of Conduct team
 
@@ -16,16 +16,13 @@
     - Workshops (Pre-conf)
     - Talks (Program)
     - T-shirt (T-shirt)
-- Lightning Talks sign up site
+- Lightning Talks sign up site (often the Code4Lib wiki)
 - Slides collection (Program)
 - Live streaming (Streaming)
 - Captioning site (Streaming)
 - Social activities site(s) (Social Activities)
 
 ### Others (and who supplies the info)
+
 - Speaker images (Program)
-- Sponsor logos (Sponsorhips)
-
-
-
-
+- Sponsor logos (Sponsorships)
