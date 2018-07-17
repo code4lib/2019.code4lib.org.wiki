@@ -87,4 +87,7 @@ git push
 Note that a lot of the internal links within the wiki (e.g. in the _Sidebar.md menu) will still reference the last year's URL and so will need to be updated. A search-and-replace of the old year for the new should do it.
 
 ## 10. Setup the CNAME
-TBD...
+
+1. Ask whomever stewards the code4lib.org domain to setup the conference year's subdomain (this has been Oregon St University in the past but will change)
+2. Once the domain has been set up, in the repo's GitHub settings go to **Options** > **GitHub Pages** > **Custom domain** and then enter the domain
+3. You won't be able to activate the **Force HTTPS** setting immediately but can return in a day or two to turn that on
