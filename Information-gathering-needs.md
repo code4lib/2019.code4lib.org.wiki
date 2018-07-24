@@ -1,3 +1,5 @@
+First take on [a spreadsheet](https://docs.google.com/spreadsheets/d/1wZqPtr4-fS1P2UmO1v2FXNB_q3DE4AQ2uy0wbTrAf9I/edit?usp=sharing) laying out this information in a sortable form.
+
 ###  Contact information (and who supplies the info)
 - Main Conference Committee (LPC)
 - Sponsorships
