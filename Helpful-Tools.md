@@ -1,5 +1,5 @@
 Cheatsheet:
-https://gist.github.com/smutnyleszek/9803727
+https://gist.github.com/magicznyleszek/9803727
 
 Available liquid filters:
 
