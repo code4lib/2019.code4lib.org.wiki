@@ -2,7 +2,7 @@
 
 Steps for transferring data to the Website Working Group:
 
-- Create an issue in [this repository](../../issues) describing the data you're providing & how it should be used
+- Create an issue in [this repository](../issues) describing the data you're providing & how it should be used
 - Create a Google Drive folder containing the assets you wish to transfer
 - Share the folder with the chair and co-chair of the Website Working Group (see [the wiki](https://wiki.code4lib.org/Code4Lib_2019_Conference_Committees#Website_Working_Group)) giving them edit access
 
