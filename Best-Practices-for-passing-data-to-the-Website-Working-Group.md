@@ -12,15 +12,15 @@ When making changes or additions to a previous data submission, we'd appreciate 
 
 If someone on your committee is comfortable doing so, you can simply submit pull requests directly to this repository with the necessary data. This is quick and works very well for images but less so for other data such as the details of a conference talk (unless you are familiar with the structure of the site).
 
-## Filenames
+## Image Filenames
 
-We'd appreciate it if you used consistent, lowercase filenames with underscores instead of spaces. For speaker images, the format is "{{surname}}_{{other names}}.jpg". For sponsors, please use the sponsor's name (acronyms are fine) _without_ the word "logo" or the image's dimensions appended to the file name.
+We'd appreciate it if you used consistent, lowercase filenames with underscores instead of spaces. For speaker images, the format is "{{surname}}_{{other names}}.jpg". For sponsors, please use the sponsor's name (acronyms are fine) _without_ the word "logo" or the image's dimensions appended to the file name. Typical file types are fine but please use three-letter, lowercase file format extensions (e.g. jpg, png, gif).
 
 ### Good Examples
 
 - mit.jpg
-- index_data.jpg
-- lorde_audre.jpg
+- index_data.gif
+- lorde_audre.png
 - curtis_jamie_lee.jpg
 
 ### Bad Examples
