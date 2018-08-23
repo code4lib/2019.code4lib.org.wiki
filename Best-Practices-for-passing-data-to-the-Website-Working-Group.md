@@ -1,5 +1,3 @@
-**Work in progress**
-
 Steps for transferring data to the Website Working Group:
 
 - Create an issue in [this repository](../issues) describing the data you're providing & how it should be used
