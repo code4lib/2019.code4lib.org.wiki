@@ -55,7 +55,7 @@ speakers-text: [speaker-names]
 speakers: [speaker-names|slug]
 time: [time]
 location: doubletree
-room: [room]
+room: [room|slug]
 slugTitle: [session-name|slug]
 ```
 
