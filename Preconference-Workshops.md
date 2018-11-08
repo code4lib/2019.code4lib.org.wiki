@@ -61,6 +61,8 @@ slugTitle: [session-name|slug]
 
 We had only one preconference location (the DoubleTree) so that's a static value, not a column in the data.
 
+**NOTE**: the workshop posts depend on having _data/locations.yml and _data/speakers.yml already defined to some extent (the post frontmatter keys off of speaker IDs, location IDs, and the room IDs under each location). You can get away with doing them first but they're intended to utilize this data.
+
 3. Manual edits may be required here. For instance, if you don't have speaker details split up into individual columns then you may need to employ search-and-replace magic to split them up (e.g. find slugified speaker IDs and split them into a `speakers` YAML array). If you have time to go through the post descriptions to HTML-ify some text that's great, too.
 
 4. Unzip the downloaded directory and place the HTML files under "_posts".
