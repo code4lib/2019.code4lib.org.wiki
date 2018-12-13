@@ -7,5 +7,6 @@
 3. [Preconference Workshops](https://github.com/code4lib/2019.code4lib.org/wiki/Preconference-Workshops)
 4. [Speakers](https://github.com/code4lib/2019.code4lib.org/wiki/Speakers)
 5. [Adding Sponsors](https://github.com/code4lib/2019.code4lib.org/wiki/Adding-Sponsors)
-6. [Conference Schedule](https://github.com/code4lib/2019.code4lib.org/wiki/Conference-Schedule)
-7. [CSS](https://github.com/code4lib/2019.code4lib.org/wiki/CSS)
+6. [Adding Posters](https://github.com/code4lib/2019.code4lib.org/wiki/Adding-Posters)
+7. [Conference Schedule](https://github.com/code4lib/2019.code4lib.org/wiki/Conference-Schedule)
+8. [CSS](https://github.com/code4lib/2019.code4lib.org/wiki/CSS)
