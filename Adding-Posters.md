@@ -8,15 +8,14 @@ Poster data is a simpler version of conference talks or preconference workshops 
 ```
 speakers-text: [authors]
 type: poster
-length: 30
 day: 2
 categories: posters
 location: TBD
 layout: presentation
-startTime: 1550677800
+startTime: 2019-02-21T15:30:00 -05:00
 ```
 
-where "authors" is the speaker name(s) in the CSV. Set the post title to it's, uh, title and the description the abstract. Enter the date of the poster session (there should only be one day). As you can tell, most of the frontmatter data is static, including the conference day/time of the poster session and layout/post type settings.
+where "authors" is the speaker name(s) in the CSV. Set the post title to the key for the title column and the description to the abstract's column. Enter the date of the poster session (there should only be one day) under startTime (you can use a date format like the one here but remember to check the time zone). As you can see, basically all of the frontmatter will be static values.
 
 - download and unzip the Jekyll markdown files
 - upload them to the website in the _posts directory
