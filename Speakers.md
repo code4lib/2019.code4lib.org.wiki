@@ -11,6 +11,28 @@ Speaker images will be provided by the conference and workshop committees, they 
 
 ## Speaker data
 
-TBD...
+Speaker data will be present in the spreadsheets provided by the Preconference and Program Committees. It will likely be present on the same worksheets as program talk and workshop information. The main pieces of information we need are:
 
-Provided to us by committees, edited into YAML?
+- full name
+- title
+- institution
+- bio (can be HTML)
+
+Once again, [fromSheetsToJekyll](https://phette23.github.io/fromSheetsToJekyll/) is your friend. You want to upload a CSV of speaker data, use the "Jekyll Data File" tab, and select settings such as these:
+
+- name
+- id - you can use a duplicate of the full name column with **Slugify** selected (we've also used hashed email addresses as ID in the past but I find this easier since the IDs will be human readable—**whatever method you use, it must match the IDs in the workshop/talk posts' "speakers" array in their frontmatter** )
+- last name (you can use an equation like `=INDEX(SPLIT(${name}, " "),1,2)` to obtain last [sic] name from full name, where `${name}` is the full name column, but you'll need to double check as some people provide additional names that throw off this reductive formula)
+- bio (select **Text**)
+- title
+- institution
+- twitter_handle (not including the "@")
+- slack_handle (not used currently)
+- github_handle (not used currently)
+- keynote (static value of `false` for most speakers)
+
+Sometimes title and institution are in the same field and another equation like `=INDEX(SPLIT(...))` using a comma delimiter can automate some of the work of splitting these up but, as with names, it will need to be double checked.
+
+Speaker images have to be manually added to each entry as the "image_src" property, though we try to use a consistent file naming convention. You can bulk add the string `image_src: /assets/img/nopics/nopic#.jpg` to every entry and then replace the "#" with a random integer from 1 to 10 to provide randomized placeholder images for everyone.
+
+Once these steps are complete, rename the downloaded file to "speakers.yml" and add it to the "_data" directory of the website repo. You can test the outcome by visiting `/speakers/` to see everyone listed. This is also a good way to catch duplicates—sometimes a speaker is doing both a preconference _and_ a program talk, so there's potential for us to list their data twice.
