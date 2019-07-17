@@ -74,8 +74,8 @@ First, create the wiki in the new repository by visiting it and creating an inde
 
 ```sh
 # clone the 2 wikis
-git clone https://github.com/code4lib/2017.code4lib.org.wiki.git
-git clone https://github.com/code4lib/2018.code4lib.org.wiki.git
+git clone git@github.com:code4lib/2017.code4lib.org.wiki.git
+git clone git@github.com:code4lib/2018.code4lib.org.wiki.git
 # copy last year into this year, overwriting whatever exists
 cp 2017.code4lib.org.wiki/* 2018.code4lib.org.wiki
 # add changes & push to github
